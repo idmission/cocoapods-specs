@@ -9,7 +9,7 @@ guaranteed to have every release.
 Put both sources at the top of your `Podfile`, this one first:
 
 ```ruby
-source 'https://github.com/Idmission-LLC/cocoapods-specs.git'
+source 'https://github.com/idmission/cocoapods-specs.git'
 source 'https://cdn.cocoapods.org/'
 
 target 'YourApp' do
@@ -19,7 +19,7 @@ end
 
 Keep the trunk line: once a `Podfile` names any `source`, CocoaPods stops adding trunk on its own, and your other
 pods still come from there. The pods download their binaries from the public GitHub releases in
-[ios-sdk-releases](https://github.com/Idmission-LLC/ios-sdk-releases/releases), so no credentials are needed.
+[ios-sdk-releases](https://github.com/idmission/ios-sdk-releases/releases), so no credentials are needed.
 `Podfile.lock` lists this repo under `SPEC REPOS` for the pods it served.
 
 | SDK | Main pod | Optional pods |
